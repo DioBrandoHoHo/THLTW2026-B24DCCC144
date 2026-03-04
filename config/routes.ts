@@ -43,19 +43,19 @@
 		component: './TodoList',
 	},
 
-	// DANH MUC HE THONG
-	// {
-	// 	name: 'DanhMuc',
-	// 	path: '/danh-muc',
-	// 	icon: 'copy',
-	// 	routes: [
-	// 		{
-	// 			name: 'ChucVu',
-	// 			path: 'chuc-vu',
-	// 			component: './DanhMuc/ChucVu',
-	// 		},
-	// 	],
-	// },
+	{
+		path: '/th01/bai1',
+		name: 'Bài 1 - Đoán số',
+		component: './th01/bai1',
+		icon: 'SmileOutlined',
+	},
+	{
+		path: '/th01/bai2',
+		name: 'Bài 2 - Quản lý học tập',
+		component: './th01/bai2',
+		icon: 'BookOutlined',
+	},
+
 
 	{
 		path: '/notification',

@@ -43,19 +43,13 @@
 		component: './TodoList',
 	},
 
-	// DANH MUC HE THONG
-	// {
-	// 	name: 'DanhMuc',
-	// 	path: '/danh-muc',
-	// 	icon: 'copy',
-	// 	routes: [
-	// 		{
-	// 			name: 'ChucVu',
-	// 			path: 'chuc-vu',
-	// 			component: './DanhMuc/ChucVu',
-	// 		},
-	// 	],
-	// },
+	// 🔥 THÊM BOOKING Ở ĐÂY
+	{
+		path: '/bookings',
+		name: 'Bookings',
+		icon: 'CalendarOutlined',
+		component: './bookings',
+	},
 
 	{
 		path: '/notification',

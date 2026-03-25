@@ -43,19 +43,41 @@
 		component: './TodoList',
 	},
 
-	// DANH MUC HE THONG
-	// {
-	// 	name: 'DanhMuc',
-	// 	path: '/danh-muc',
-	// 	icon: 'copy',
-	// 	routes: [
-	// 		{
-	// 			name: 'ChucVu',
-	// 			path: 'chuc-vu',
-	// 			component: './DanhMuc/ChucVu',
-	// 		},
-	// 	],
-	// },
+	// ================= TH04 - QUẢN LÝ VĂN BẰNG =================
+	{
+		name: 'QuanLyVanBang',
+		path: '/van-bang',
+		icon: 'FileTextOutlined',
+		routes: [
+			{
+				path: 'so-van-bang',
+				name: 'SoVanBang',
+				component: './SoVanBang',
+			},
+			{
+				path: 'quyet-dinh',
+				name: 'QuyetDinh',
+				component: './QuyetDinh',
+			},
+			{
+				path: 'cau-hinh',
+				name: 'CauHinh',
+				component: './CauHinh',
+			},
+			{
+				path: 'danh-sach',
+				name: 'VanBang',
+				component: './VanBang',
+			},
+			{
+				path: 'tra-cuu',
+				name: 'TraCuu',
+				component: './TraCuu',
+			},
+		],
+	},
+
+	// ===============================================
 
 	{
 		path: '/notification',

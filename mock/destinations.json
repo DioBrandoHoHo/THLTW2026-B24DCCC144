@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Đà Nẵng",
+    "type": "beach",
+    "price": 2000000,
+    "rating": 4,
+    "image": "/images/danang.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Sapa",
+    "type": "mountain",
+    "price": 1500000,
+    "rating": 5,
+    "image": "/images/sapa.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Hà Nội",
+    "type": "city",
+    "price": 1000000,
+    "rating": 3,
+    "image": "/images/hanoi.jpg"
+  }
+]

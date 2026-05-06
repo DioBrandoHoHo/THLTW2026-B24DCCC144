@@ -24,6 +24,32 @@
 		component: './TrangChu',
 		icon: 'HomeOutlined',
 	},
+
+	// --- BẮT ĐẦU PHẦN THÊM MỚI CHO TH09 ---
+	{
+		path: '/th09',
+		name: 'Thực hành 09',
+		icon: 'CheckSquareOutlined',
+		routes: [
+			{
+				path: '/th09/dashboard',
+				name: 'Thống kê',
+				component: './Dashboard',
+			},
+			{
+				path: '/th09/kanban',
+				name: 'Kanban Board',
+				component: './Kanban',
+			},
+			{
+				path: '/th09/tasks',
+				name: 'Danh sách Task',
+				component: './TaskList',
+			},
+		],
+	},
+	// --- KẾT THÚC PHẦN THÊM MỚI ---
+
 	{
 		path: '/gioi-thieu',
 		name: 'About',
@@ -44,18 +70,7 @@
 	},
 
 	// DANH MUC HE THONG
-	// {
-	// 	name: 'DanhMuc',
-	// 	path: '/danh-muc',
-	// 	icon: 'copy',
-	// 	routes: [
-	// 		{
-	// 			name: 'ChucVu',
-	// 			path: 'chuc-vu',
-	// 			component: './DanhMuc/ChucVu',
-	// 		},
-	// 	],
-	// },
+	// { ... } (Giữ nguyên phần này)
 
 	{
 		path: '/notification',
@@ -81,6 +96,7 @@
 	},
 	{
 		path: '/',
+		redirect: '/dashboard', // Nên thêm redirect để vào thẳng dashboard khi mở web
 	},
 	{
 		path: '/403',
